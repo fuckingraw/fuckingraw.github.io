@@ -13,13 +13,15 @@
   h1{font-size:clamp(32px,6vw,54px);line-height:1.05;margin:14px 0}
   h2.section{font-size:26px;margin:44px 0 6px}
   .sub{color:var(--muted);font-size:18px;line-height:1.55;max-width:680px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:24px}
   .card{background:linear-gradient(160deg,var(--card),#0b1029);border:1px solid var(--line);border-radius:18px;padding:22px}
   .card.feature{border-color:var(--accent)}
   .step{letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-size:12px;font-weight:800}
   .price{font-size:30px;font-weight:800;color:var(--accent);margin-top:6px}
   .card h3{font-size:20px;margin:8px 0}.card p{color:var(--muted);line-height:1.5}
-  a.btn{display:inline-block;margin-top:10px;background:var(--accent);color:#1a1200;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:999px}
+  a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin:10px 8px 0 0;background:var(--accent);color:#1a1200;font-weight:800;text-decoration:none;padding:12px 18px;border-radius:999px;text-align:center}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:4px}
+  @media(max-width:560px){main{padding:28px 16px 48px}.hero-ctas a.btn{flex:1 1 100%;margin-right:0}.card a.btn{display:flex;margin-right:0}}
   a.btn.alt{background:transparent;color:var(--accent2);border:1px solid var(--accent2)}
   .arrow{text-align:center;color:var(--accent2);font-size:22px;margin:10px 0 0}
   footer{margin-top:36px;color:var(--muted);font-size:14px;line-height:1.6;border-top:1px solid var(--line);padding-top:18px}
@@ -30,8 +32,9 @@
 <main>
   <div class="kicker">Work Abroad · Raw Kits · RAW Club</div>
   <h1>Start abroad prepared.<br>Accommodation first.</h1>
-  <p class="sub">Practical kits from real hospitality experience in Europe: live-in jobs, CVs, interview prep, phrases, money and first-30-days survival. Honest guides — no job, interview, income or results guarantee. Never pay anyone for a job.</p>
-  <p><a class="btn" href="free-checklist.html">Start free — Accommodation-First Checklist</a></p>
+  <p class="sub"><strong>For workers:</strong> practical kits from real hospitality experience in Europe — live-in jobs, CVs, interview prep, phrases, money and first-30-days survival. Honest guides — no job, interview, income or results guarantee. Never pay anyone for a job.</p>
+  <p class="sub"><strong>For hotels, hostels, surf camps &amp; restaurants:</strong> a direct-booking website + multilingual AI phone receptionist, starting with a free demo.</p>
+  <p class="hero-ctas"><a class="btn" href="free-checklist.html">Start free — Accommodation-First Checklist</a> <a class="btn alt" href="#services">Hospitality business? Free demo ↓</a></p>
 
   <h2 class="section">The path, step by step</h2>
   <p class="sub">Start free. Go deeper only if it helps you.</p>
@@ -49,21 +52,21 @@
       <div class="price">€29.99</div>
       <h3>Work Abroad Entry Bundle — 3 Kits</h3>
       <p><strong>What you get:</strong> 3 digital kits, 41 PDF pages total — Starter Kit (19p: CV templates EN/PT/FR, 9 application emails in 4 languages, interview answers, phrases, checklists, 30-day plan), Seasonal Worker Survival (8p: first-30-days money/housing/food) and CV &amp; Interview Kit (14p: templates in 4 languages, 10 interview answers, tracker), with editable files. Preparation only — no job or interview guaranteed.</p>
-      <a class="btn" href="https://payhip.com/b/9lmpv">Get the Entry Bundle</a>
+      <a class="btn" href="https://payhip.com/b/9lmpv">Get the Entry Bundle — €29.99</a>
     </article>
     <article class="card">
       <div class="step">Step 3 · Full library</div>
       <div class="price">€79.99</div>
       <h3>All 10 Work Abroad Kits</h3>
-      <p><strong>What you get:</strong> all 10 Work Abroad digital kits, 127 PDF pages total, including the 3 Entry kits — starter, seasonal survival, restaurant/hotel phrases EN/PT/FR/ES, CV &amp; interview, moving country, airport-transfer driving, ski resorts, AI job-hunting prompts, Portuguese workers abroad and hard-season support, with editable files. A preparation library, not job placement.</p>
-      <a class="btn" href="https://payhip.com/b/Aheyr">Get All 10 Kits</a>
+      <p><strong>What you get:</strong> all 10 Work Abroad digital kits, 127 PDF pages total, including the 3 Entry kits — starter, seasonal survival, restaurant/hotel phrases EN/PT/FR/ES, CV &amp; interview, moving country, airport-transfer driving, ski resorts, AI job-hunting prompts, Portuguese workers abroad and hard-season support, with editable files. Honest sizes: the shortest kits are short guides — Surviving Hard Season 4 pages, Ski Resort Worker 6 pages, Seasonal Worker Survival 8 pages; the longest is 20 pages. A preparation library, not job placement.</p>
+      <a class="btn" href="https://payhip.com/b/Aheyr">Get All 10 Kits — €79.99</a>
     </article>
     <article class="card">
       <div class="step">Step 4 · Keep going</div>
       <div class="price">€12.99/mo</div>
       <h3>RAW Club</h3>
-      <p><strong>What you get:</strong> monthly RAW Club membership for men rebuilding and moving forward, with new monthly releases. Check the Payhip page for the current inclusions before joining. Cancel anytime. No income, job or results guarantee.</p>
-      <a class="btn alt" href="https://payhip.com/b/8Q6uz">Join RAW Club</a>
+      <p><strong>What you get:</strong> monthly RAW Club membership for men rebuilding — one new digital guide/tool release each month, member updates by email, and early access to new RAW releases. Digital membership only; no coaching. Cancel anytime. No income, job or results guarantee.</p>
+      <a class="btn alt" href="https://payhip.com/b/8Q6uz">Join RAW Club — €12.99/mo</a>
     </article>
   </section>
 
@@ -79,7 +82,7 @@
       <div class="price">€79.99</div>
       <h3>Raw Kits Life Bundle</h3>
       <p><strong>What you get:</strong> 10 everyday-life digital guides, 181 PDF pages total — budget, cooking for one, small home, used car, phone productivity, AI prompts, relationships, faith, fitness and sleep — each with checklists, trackers or scripts and editable files. Educational guides; no health, money or life result guaranteed.</p>
-      <a class="btn" href="https://payhip.com/b/D1MvI">Get the Life Bundle</a>
+      <a class="btn" href="https://payhip.com/b/D1MvI">Get the Life Bundle — €79.99</a>
     </article>
     <article class="card">
       <div class="price">25% off</div>
@@ -89,9 +92,9 @@
     </article>
     <article class="card">
       <div class="price">€4.99</div>
-      <h3>AI Course</h3>
-      <p><strong>What you get:</strong> a low-price, education-only AI course on using AI tools calmly — risk first, paper-test before real money, journaling and copy-paste prompts. No signals, no trading for you, not financial advice, no income or profit promise.</p>
-      <a class="btn alt" href="https://payhip.com/b/Y9RAK">See the AI Course</a>
+      <h3>Practical AI Tools: Starter Course</h3>
+      <p><strong>What you get:</strong> a short, education-only starter course on using AI tools responsibly for study, work and creative tasks, with guided practice and copy-paste prompts. Beginner scope — not a complete/master course. It does not provide trading signals, financial advice or income/profit promises.</p>
+      <a class="btn alt" href="https://payhip.com/b/Y9RAK">See the Starter Course — €4.99</a>
     </article>
     <article class="card">
       <div class="price">€299</div>
@@ -113,7 +116,7 @@
     </article>
   </section>
 
-  <h2 class="section">Services for businesses</h2>
+  <h2 class="section" id="services">Services for businesses</h2>
   <section class="grid">
     <article class="card feature">
       <div class="step">Flagship · Founding pilot · 3 businesses</div>
